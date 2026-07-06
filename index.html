@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blue Slate Realty - Premium real estate and construction services delivering excellence in property development, sales, and management.">
+    <meta name="keywords" content="real estate, construction, property development, luxury homes, apartments, lands for sale, building consultation">
+    <meta name="author" content="Blue Slate Realty">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://theblueslaterealty.com/">
+    <meta property="og:title" content="Blue Slate Realty | Trust. Commitment. Excellence.">
+    <meta property="og:description" content="Premium real estate and construction services delivering excellence in property development, sales, and management.">
+    <meta property="og:image" content="images/logo2.jpeg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://theblueslaterealty.com/">
+    <meta property="twitter:title" content="Blue Slate Realty | Trust. Commitment. Excellence.">
+    <meta property="twitter:description" content="Premium real estate and construction services delivering excellence in property development, sales, and management.">
+    <meta property="twitter:image" content="images/logo2.jpeg">
+
+    <title>Blue Slate Realty | Premium Real Estate & Construction</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo2.jpeg" type="image/x-icon">
+
+    <!-- Structured Data: RealEstateAgent -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "RealEstateAgent",
+            "name": "Blue Slate Realty",
+            "image": "images/logo2.jpeg",
+            "telephone": "+233-54-046-1103",
+            "email": "okangmens@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "GZ-107-8146, P.O. Box TS 881",
+                "addressLocality": "Teshie",
+                "addressCountry": "GH"
+            },
+            "founder": {
+                "@type": "Person",
+                "name": "Christopher Okang",
+                "jobTitle": "CEO"
+            },
+            "priceRange": "$$$"
+        }
+    </script>
+
+    <style>
+/* Mobile close button – hidden on desktop, visible when menu is open */
+.mobile-close-btn {
+    display: none;
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1501;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .navigation-navbar {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 82%;
+        max-width: 360px;
+        height: 100dvh;
+        background: rgba(5,10,20,0.97);
+        backdrop-filter: blur(30px);
+        padding: 104px 28px 28px;
+        transition: right 0.52s cubic-bezier(0.77, 0, 0.175, 1);
+        z-index: 1500;
+    }
+
+    .mobile-close-btn {
+        display: flex;
+    }
+
+    /* ============================================================
+       FULL-SCREEN MOBILE HERO — IMAGE COVERS EVERYTHING
+       ============================================================ */
+
+    /* Hero section — takes full viewport height */
+    .hero-canvas-section {
+        min-height: 100dvh !important;
+        height: 100dvh !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        position: relative !important;
+        overflow: hidden !important;
+        width: 100% !important;
+    }
+
+    /* Background image — covers EVERYTHING, no gaps */
+    .hero-image-fallback-layer {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        z-index: 0 !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        animation: none !important;
+        transform: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Dark overlay for text readability */
+    .hero-dark-overlay-mesh {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 1 !important;
+        background: linear-gradient(
+            180deg,
+            rgba(4, 10, 20, 0.15) 0%,
+            rgba(4, 10, 20, 0.40) 35%,
+            rgba(4, 10, 20, 0.75) 65%,
+            rgba(4, 10, 20, 0.92) 100%
+        ) !important;
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    /* Container — full width, no side padding */
+    .hero-max-container {
+        position: relative !important;
+        z-index: 2 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        text-align: center !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100% !important;
+        padding: 20px 16px 30px !important;
+        margin: 0 !important;
+    }
+
+    /* Hide the floating property card on mobile */
+    .hero-visual-floating-frame {
+        display: none !important;
+    }
+
+    /* Hide the decorative orb */
+    .liquid-glass-orb-container {
+        display: none !important;
+    }
+
+    /* ============================================================
+       HEADING — FULL WIDTH, NO SPACE ON SIDES
+       ============================================================ */
+
+    .hero-prime-header {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Badge/tag */
+    .hero-prime-header .section-badge-tag {
+        font-size: 0.6rem !important;
+        letter-spacing: 2.8px !important;
+        padding: 4px 14px !important;
+        margin-bottom: 10px !important;
+        background: rgba(26, 107, 138, 0.30) !important;
+        border-color: rgba(42, 141, 179, 0.35) !important;
+        text-transform: uppercase !important;
+    }
+
+    /* MAIN HEADING — WIDE, TAKES FULL WIDTH */
+    .hero-prime-header h1 {
+        font-size: 2.8rem !important;
+        line-height: 1.05 !important;
+        letter-spacing: -1.5px !important;
+        margin-bottom: 10px !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55) !important;
+        word-break: break-word !important;
+    }
+
+    /* Subtitle — FULL WIDTH */
+    .hero-prime-header p {
+        font-size: 1.05rem !important;
+        line-height: 1.6 !important;
+        margin-bottom: 20px !important;
+        padding: 0 4px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        color: #dce8f2 !important;
+        text-shadow: 0 2px 16px rgba(0, 0, 0, 0.50) !important;
+    }
+
+    /* Buttons — full width, stacked */
+    .hero-buttons-row {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        max-width: 380px !important;
+        margin: 0 auto 18px !important;
+        gap: 12px !important;
+    }
+
+    .hero-buttons-row a {
+        width: 100% !important;
+        justify-content: center !important;
+        padding: 14px 20px !important;
+        font-size: 0.95rem !important;
+        text-align: center !important;
+    }
+
+    /* Stats panel — full width, glass effect */
+    .hero-stats-panel-strip {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+        padding: 14px 12px !important;
+        width: 100% !important;
+        max-width: 400px !important;
+        margin: 0 auto !important;
+        background: rgba(255, 255, 255, 0.055) !important;
+        backdrop-filter: blur(18px) !important;
+        -webkit-backdrop-filter: blur(18px) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 16px !important;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.30) !important;
+    }
+
+    .stat-metric-node {
+        padding: 4px 0 !important;
+        text-align: center !important;
+    }
+
+    .stat-count-value {
+        font-size: 1.7rem !important;
+        font-weight: 840 !important;
+        background: linear-gradient(135deg, #fff, #8ad7f1) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        display: inline-block !important;
+    }
+
+    .stat-label-text {
+        font-size: 0.6rem !important;
+        letter-spacing: 1.2px !important;
+        text-transform: uppercase !important;
+        color: #9fb3c8 !important;
+        display: block !important;
+        margin-top: 2px !important;
+    }
+}
+
+/* ============================================================
+   VERY SMALL PHONES (under 400px)
+   ============================================================ */
+@media (max-width: 420px) {
+    .hero-prime-header h1 {
+        font-size: 2.2rem !important;
+        line-height: 1.08 !important;
+    }
+
+    .hero-prime-header p {
+        font-size: 0.92rem !important;
+    }
+
+    .hero-stats-panel-strip {
+        padding: 12px 10px !important;
+        gap: 4px !important;
+    }
+
+    .stat-count-value {
+        font-size: 1.4rem !important;
+    }
+
+    .stat-label-text {
+        font-size: 0.5rem !important;
+    }
+
+    .hero-buttons-row a {
+        padding: 12px 16px !important;
+        font-size: 0.85rem !important;
+    }
+}
+
+/* ============================================================
+   LANDSCAPE PHONES
+   ============================================================ */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-canvas-section {
+        min-height: 100dvh !important;
+        height: 100dvh !important;
+    }
+
+    .hero-prime-header h1 {
+        font-size: 2.4rem !important;
+    }
+
+    .hero-prime-header p {
+        font-size: 0.95rem !important;
+        margin-bottom: 14px !important;
+    }
+
+    .hero-buttons-row {
+        flex-direction: row !important;
+        max-width: 460px !important;
+        gap: 10px !important;
+    }
+
+    .hero-buttons-row a {
+        padding: 10px 16px !important;
+        font-size: 0.82rem !important;
+    }
+
+    .hero-stats-panel-strip {
+        grid-template-columns: repeat(4, 1fr) !important;
+        padding: 10px 14px !important;
+        max-width: 500px !important;
+    }
+
+    .stat-count-value {
+        font-size: 1.3rem !important;
+    }
+}
+    </style>
+</head>
+<body class="loading">
+
+    <!-- ==================== PRELOADER ==================== -->
+    <div id="preloader" class="preloader">
+        <div class="liquid-glass-loader">
+            <div class="blob-element-one"></div>
+            <div class="blob-element-two"></div>
+            <div class="glass-strut">
+                <div class="logo-wrapper preloader-logo">
+                    <img src="images/logo.jpg" alt="Blue Slate Realty" class="preloader-logo-img">
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-fluid-line"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MOUSE GLOW TRACKER ==================== -->
+    <div class="mouse-glow-tracker" id="mouseGlow"></div>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header class="main-header" id="stickyHeader">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo-wrapper frame-link">
+                <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="header-logo">
+                <span class="logo-text">BLUE <span class="logo-accent" style="color: blue;">SLATE</span></span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation-navbar" id="mainNav">
+                <!-- CLOSE BUTTON -->
+                <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close Menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <ul class="nav-links-list">
+                    <li><a href="index.html" class="nav-item active frame-link">Home</a></li>
+                    <li><a href="about.html" class="nav-item frame-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-item frame-link">Services</a></li>
+                    <li><a href="blog.html" class="nav-item frame-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-item frame-link">Contact</a></li>
+                    <li><a href="properties.html" class="nav-item active frame-link">Properties</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <a href="tel:+233540461103" class="btn-call-glass frame-link">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+                <a href="https://wa.me/233540461103" target="_blank" class="btn-whatsapp-glass frame-link">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="contact.html#booking-section" class="btn-liquid-glass frame-link">
+                    <span>Enquire Now</span>
+                    <div class="fluid-wave"></div>
+                </a>
+                <button class="mobile-toggle-hamburger" id="hamburgerMenu" aria-label="Toggle Navigation Menu">
+                    <span class="bar line-top"></span>
+                    <span class="bar line-mid"></span>
+                    <span class="bar line-bot"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-canvas-section">
+            <div class="hero-image-fallback-layer" style="background-image: url('images/building.jpg');"></div>
+            <div class="hero-dark-overlay-mesh"></div>
+
+            <div class="hero-max-container max-width-container">
+                <div class="hero-prime-header scroll-reveal-element revealed-active">
+                    <span class="section-badge-tag">Blue Slate Realty</span>
+                    <h1 class="shimmer-text">Building Dreams,<br>Delivering Excellence</h1>
+                    <p>Trust. Commitment. Excellence. We provide premium real estate solutions, luxury property development, and professional construction services across Ghana.</p>
+
+                    <div class="hero-buttons-row">
+                        <a href="services.html" class="btn-liquid-glass frame-link">
+                            <span>Explore Our Services</span>
+                            <div class="fluid-wave"></div>
+                        </a>
+                        <a href="contact.html#booking-section" class="btn-secondary-glass frame-link">
+                            <i class="fa-solid fa-phone"></i> Enquire Now
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="hero-stats-panel-strip">
+                        <div class="stat-metric-node">
+                            <span class="stat-count-value" data-target-limit="150">0</span>
+                            <span class="stat-label-text">Properties Sold</span>
+                        </div>
+                        <div class="stat-metric-node">
+                            <span class="stat-count-value" data-target-limit="85">0</span>
+                            <span class="stat-label-text">Projects Built</span>
+                        </div>
+                        <div class="stat-metric-node">
+                            <span class="stat-count-value" data-target-limit="12">0</span>
+                            <span class="stat-label-text">Years Experience</span>
+                        </div>
+                        <div class="stat-metric-node">
+                            <span class="stat-count-value" data-target-limit="99">0</span>
+                            <span class="stat-label-text">Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating property card with image -->
+                <div class="hero-visual-floating-frame scroll-reveal-element" style="margin-top: 50px;">
+                    <div class="hero-property-card">
+                        <img src="images/building.jpg" alt="Luxury home built by Blue Slate Realty" loading="lazy">
+                    </div>
+                    <div class="liquid-glass-orb-container"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Services Section (all with images) -->
+        <section class="global-content-section">
+            <div class="section-structural-header scroll-reveal-element">
+                <span class="section-badge-tag">What We Offer</span>
+                <h2>Our Core Services</h2>
+                <p class="section-subtitle">Comprehensive real estate and construction solutions tailored to your needs</p>
+            </div>
+
+            <div class="glass-cards-grid-matrix">
+                <!-- 1. Residential Construction -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&auto=format&fit=crop" alt="Residential construction" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-house-chimney"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Construction</span>
+                        <h3 class="card-title-text">Residential Construction</h3>
+                        <p class="card-desc-body">Custom homes, luxury estates, apartments, and residential complexes built with premium materials and exceptional craftsmanship — designed exactly how you envision it.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2. Commercial Construction -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop" alt="Commercial construction" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-building"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Construction</span>
+                        <h3 class="card-title-text">Commercial Construction</h3>
+                        <p class="card-desc-body">Office complexes, retail spaces, shopping malls, hotels, and industrial facilities built to international standards and delivered on schedule.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 3. House Sales -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&auto=format&fit=crop" alt="House for sale" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-home"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Sales</span>
+                        <h3 class="card-title-text">House Sales</h3>
+                        <p class="card-desc-body">Premium houses for sale in prime locations across Ghana. Find your dream home with our expert guidance, property viewings, and full-service support.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 4. Apartment Sales -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&auto=format&fit=crop" alt="Modern apartment" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-building-columns"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Sales</span>
+                        <h3 class="card-title-text">Apartment Sales</h3>
+                        <p class="card-desc-body">Modern apartments in desirable neighbourhoods across Greater Accra and beyond. Secure your investment in quality residential properties today.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 5. Land Sales -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop" alt="Prime land" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Sales</span>
+                        <h3 class="card-title-text">Land Sales</h3>
+                        <p class="card-desc-body">Prime, verified land for residential, commercial, and industrial development. Expert guidance on land acquisition, title verification, and strategic investment.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 6. Property Development -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&auto=format&fit=crop" alt="Property development" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-helmet-safety"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Development</span>
+                        <h3 class="card-title-text">Property Development</h3>
+                        <p class="card-desc-body">End-to-end property development from concept to completion, including site planning, architectural design, permitting, construction, and handover.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 7. Property Management -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&auto=format&fit=crop" alt="Property management" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-handshake"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Management</span>
+                        <h3 class="card-title-text">Property Management</h3>
+                        <p class="card-desc-body">Professional management services including maintenance coordination, tenant relations, rent collection, and financial reporting for your property portfolio.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 8. Renovation -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&auto=format&fit=crop" alt="Renovation work" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Renovation</span>
+                        <h3 class="card-title-text">Renovation</h3>
+                        <p class="card-desc-body">Expert renovation and remodelling services for residential and commercial properties. Transform and upgrade your space with quality craftsmanship and modern finishes.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 9. Building Consultation -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop" alt="Building consultation" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Consultancy</span>
+                        <h3 class="card-title-text">Building Consultation</h3>
+                        <p class="card-desc-body">Expert advisory on feasibility studies, building regulations, architectural design review, cost estimation, and project planning to set your project up for success.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 10. Site Supervision -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&auto=format&fit=crop" alt="Site supervision" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-clipboard-check"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Supervision</span>
+                        <h3 class="card-title-text">Site Supervision</h3>
+                        <p class="card-desc-body">Professional on-site supervision ensuring quality control, safety compliance, contractor accountability, and timely project completion to specification.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 11. Real Estate Investment -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=600&auto=format&fit=crop" alt="Real estate investment" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-chart-line"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Investment</span>
+                        <h3 class="card-title-text">Real Estate Investment</h3>
+                        <p class="card-desc-body">Strategic guidance on real estate investment opportunities, portfolio diversification, property valuation, and maximising returns on your property assets.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 12. Interior Design -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&auto=format&fit=crop" alt="Interior design" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-couch"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Design</span>
+                        <h3 class="card-title-text">Interior Design</h3>
+                        <p class="card-desc-body">Luxury interior design and full fit-out services for residential and commercial spaces. Create beautiful, functional environments that reflect your style and brand.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 13. Property Rentals (NEW) -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&auto=format&fit=crop" alt="Property for rent" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-key"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Rentals</span>
+                        <h3 class="card-title-text">Property Rentals</h3>
+                        <p class="card-desc-body">Premium houses and apartments available for rent across Ghana. We connect you with well‑maintained properties that match your lifestyle and budget.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- 14. Post‑Construction Cleaning (NEW) -->
+                <div class="glassmorphic-premium-card service-image-card scroll-reveal-element">
+                    <img src="images/cleaning.jpg" alt="Post-construction cleaning" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-broom"></i></div>
+                        <span class="section-badge-tag" style="margin-bottom:12px;">Cleaning</span>
+                        <h3 class="card-title-text">Post‑Construction Cleaning</h3>
+                        <p class="card-desc-body">Thorough deep‑cleaning after construction or renovation. We remove dust, debris, and residues, leaving your new space spotless, safe, and ready to occupy.</p>
+                        <a href="contact.html#booking-section" class="card-anchor-link frame-link">Enquire Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="global-content-section" style="background: rgba(26, 107, 138, 0.02); border-top: 1px solid rgba(255,255,255,0.02);">
+            <div class="section-structural-header scroll-reveal-element">
+                <span class="section-badge-tag">Client Testimonials</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+
+            <div class="testimonial-carousel-slider-shell scroll-reveal-element">
+                <div class="carousel-viewport-rail">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide-node">
+                        <div class="testimonial-glass-quote-box">
+                            <i class="fa-solid fa-quote-left quote-icon-mark"></i>
+                            <p class="quote-verbatim-text">Blue Slate Realty delivered exceptional service throughout our home purchase. Their professionalism and attention to detail made the entire process seamless.</p>
+                            <div class="client-profile-metadata">
+                                <div class="avatar-image-mask"><i class="fa-solid fa-user"></i></div>
+                                <div class="client-identity-stack">
+                                    <span class="client-fullname">Dr. Kofi Mensah</span>
+                                    <span class="client-corporate-title">Homeowner, Accra</span>
+                                    <div class="star-rating-row">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide-node">
+                        <div class="testimonial-glass-quote-box">
+                            <i class="fa-solid fa-quote-left quote-icon-mark"></i>
+                            <p class="quote-verbatim-text">The team at Blue Slate Realty built our commercial complex to the highest standards. Their commitment to quality and timelines was impressive.</p>
+                            <div class="client-profile-metadata">
+                                <div class="avatar-image-mask"><i class="fa-solid fa-user"></i></div>
+                                <div class="client-identity-stack">
+                                    <span class="client-fullname">Mrs. Ama Serwaa</span>
+                                    <span class="client-corporate-title">Business Owner, Tema</span>
+                                    <div class="star-rating-row">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide-node">
+                        <div class="testimonial-glass-quote-box">
+                            <i class="fa-solid fa-quote-left quote-icon-mark"></i>
+                            <p class="quote-verbatim-text">I purchased land through Blue Slate Realty and couldn't be happier. Their expertise and transparency made the transaction smooth and trustworthy.</p>
+                            <div class="client-profile-metadata">
+                                <div class="avatar-image-mask"><i class="fa-solid fa-user"></i></div>
+                                <div class="client-identity-stack">
+                                    <span class="client-fullname">Mr. Kwame Asare</span>
+                                    <span class="client-corporate-title">Investor, Kumasi</span>
+                                    <div class="star-rating-row">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="carousel-manual-navigation-controls">
+                    <button class="btn-carousel-arrow" id="carouselPrev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="btn-carousel-arrow" id="carouselNext" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="premium-footer">
+        <div class="footer-wave-separator">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill-path"></path>
+            </svg>
+        </div>
+        <div class="footer-grid-layout max-width-container" style="padding: 20px">
+            <div class="footer-brand-column">
+                <div class="logo-wrapper footer-logo">
+                    <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="footer-logo-img">
+                    <span class="logo-text">BLUE <span class="logo-accent">SLATE</span></span>
+                </div>
+                <p class="brand-pitch-text">Trust. Commitment. Excellence. We deliver premium real estate solutions, luxury property development, and professional construction services across Ghana.</p>
+                <p class="brand-pitch-text" style="font-size:0.85rem; color: var(--color-sea-blue);">
+                    <i class="fa-solid fa-location-dot"></i> GZ-107-8146, P.O. Box TS 881, Teshie
+                </p>
+                <div class="social-links-row">
+                    <a href="https://www.instagram.com/realtyblueslate" target="_blank" class="social-glass-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@blue.slate.realty" target="_blank" class="social-glass-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/@blueslaterealty" target="_blank" class="social-glass-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/233540461103" target="_blank" class="social-glass-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Quick Links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+                    <li><a href="blog.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Insights</a></li>
+                    <li><a href="contact.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Our Services</h4>
+                <ul class="footer-links-list">
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Residential Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Commercial Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Sales</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Management</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Land Sales</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Contact Us</h4>
+                <ul class="footer-links-list footer-contact-list">
+                    <li><a href="tel:+233540461103" class="frame-link"><i class="fa-solid fa-phone"></i> 054 046 1103</a></li>
+                    <li><a href="tel:+233543489946" class="frame-link"><i class="fa-solid fa-phone"></i> 054 348 9946</a></li>
+                    <li><a href="https://wa.me/233540461103" target="_blank" class="frame-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                    <li><a href="mailto:okangmens@gmail.com" class="frame-link"><i class="fa-solid fa-envelope"></i> okangmens@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-baseline">
+            <div class="baseline-container max-width-container">
+                <span class="copyright-notice">© 2026 Blue Slate Realty. All rights reserved. Trust. Commitment. Excellence.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="backToTopButton" class="back-to-top-scroller" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up-long"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

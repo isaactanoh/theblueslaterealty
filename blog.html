@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blue Slate Realty Insights — Expert advice, market trends, and insights on real estate, construction, and property investment in Ghana.">
+    <meta name="keywords" content="real estate blog Ghana, construction insights, property investment tips, market trends, building advice, Blue Slate Realty">
+    <meta name="author" content="Blue Slate Realty">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://theblueslaterealty.com/blog">
+    <meta property="og:title" content="Insights | Blue Slate Realty">
+    <meta property="og:description" content="Expert advice, market trends, and insights on real estate, construction, and property investment in Ghana.">
+    <meta property="og:image" content="images/logo2.jpeg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://theblueslaterealty.com/blog">
+    <meta property="twitter:title" content="Insights | Blue Slate Realty">
+    <meta property="twitter:description" content="Expert advice, market trends, and insights on real estate, construction, and property investment in Ghana.">
+    <meta property="twitter:image" content="images/logo2.jpeg">
+
+    <title>Insights | Blue Slate Realty — Real Estate & Construction Blog</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo2.jpeg" type="image/x-icon">
+
+    <!-- Structured Data: Blog -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "name": "Blue Slate Realty Insights",
+            "description": "Expert advice, market trends, and insights on real estate, construction, and property investment in Ghana.",
+            "publisher": {
+                "@type": "RealEstateAgent",
+                "name": "Blue Slate Realty",
+                "telephone": "+233-54-046-1103",
+                "email": "okangmens@gmail.com"
+            }
+        }
+    </script>
+
+    <style>
+        /* Mobile close button – hidden on desktop, visible when menu is open */
+        .mobile-close-btn {
+            display: none;
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 40px;
+            height: 40px;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1501; /* above the nav itself */
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .navigation-navbar {
+                /* make it relative for absolute positioning of close button */
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 82%;
+                max-width: 360px;
+                height: 100dvh;
+                background: rgba(5,10,20,0.97);
+                backdrop-filter: blur(30px);
+                padding: 104px 28px 28px;
+                transition: right 0.52s cubic-bezier(0.77, 0, 0.175, 1);
+                z-index: 1500;
+            }
+
+            .mobile-close-btn {
+                display: flex;
+            }
+        }
+    </style>
+
+</head>
+<body class="loading">
+
+    <!-- ==================== MOUSE GLOW TRACKER ==================== -->
+    <div class="mouse-glow-tracker" id="mouseGlow"></div>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header class="main-header" id="stickyHeader">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo-wrapper frame-link">
+                <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="header-logo">
+                <span class="logo-text">BLUE <span class="logo-accent">SLATE</span></span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation-navbar" id="mainNav">
+                <!-- CLOSE BUTTON -->
+                <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close Menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <ul class="nav-links-list">
+                    <li><a href="index.html" class="nav-item active frame-link">Home</a></li>
+                    <li><a href="about.html" class="nav-item frame-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-item frame-link">Services</a></li>
+                    <li><a href="blog.html" class="nav-item frame-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-item frame-link">Contact</a></li>
+                    <li><a href="properties.html" class="nav-item active frame-link">Properties</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <a href="tel:+233540461103" class="btn-call-glass frame-link">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+                <a href="https://wa.me/233540461103" target="_blank" class="btn-whatsapp-glass frame-link">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="contact.html#booking-section" class="btn-liquid-glass frame-link">
+                    <span>Enquire Now</span>
+                    <div class="fluid-wave"></div>
+                </a>
+                <button class="mobile-toggle-hamburger" id="hamburgerMenu" aria-label="Toggle Navigation Menu">
+                    <span class="bar line-top"></span>
+                    <span class="bar line-mid"></span>
+                    <span class="bar line-bot"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- Inner Hero Banner -->
+        <section class="inner-hero-canvas">
+            <span class="section-badge-tag">Blue Slate Insights</span>
+            <h1 class="shimmer-text">Real Estate & Construction Insights</h1>
+            <p>Expert advice, market trends, and insights on real estate, construction, and property investment in Ghana.</p>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="global-content-section">
+            <!-- Search & Filter Controls -->
+            <div class="blog-controls-dashboard scroll-reveal-element">
+                <div class="search-input-wrapper">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="blogSearchField" class="glass-form-input" placeholder="Search articles..." aria-label="Search Field Input">
+                </div>
+                <div class="filter-pills-row">
+                    <button class="btn-filter-pill active" data-filter="all">All</button>
+                    <button class="btn-filter-pill" data-filter="construction">Construction</button>
+                    <button class="btn-filter-pill" data-filter="investment">Investment</button>
+                    <button class="btn-filter-pill" data-filter="development">Development</button>
+                    <button class="btn-filter-pill" data-filter="market">Market Trends</button>
+                </div>
+            </div>
+
+            <!-- Blog Cards Grid (now with images) -->
+            <div class="glass-cards-grid-matrix" id="blogGridContainer">
+                <!-- Card 1 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&auto=format&fit=crop" alt="Modern construction techniques" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-helmet-safety"></i></div>
+                        <span class="section-badge-tag">Construction</span>
+                        <h3 class="card-title-text">Modern Construction Techniques in Ghana</h3>
+                        <p class="card-desc-body">Exploring innovative construction methods and sustainable building practices transforming the Ghanaian real estate landscape.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="investment">
+                    <img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=600&auto=format&fit=crop" alt="Real estate investment strategies" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-chart-line"></i></div>
+                        <span class="section-badge-tag">Investment</span>
+                        <h3 class="card-title-text">Smart Real Estate Investment Strategies</h3>
+                        <p class="card-desc-body">Key strategies for successful real estate investment, including market analysis, property selection, and portfolio management.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="development">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&auto=format&fit=crop" alt="Property development trends" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-city"></i></div>
+                        <span class="section-badge-tag">Development</span>
+                        <h3 class="card-title-text">Property Development Trends 2026</h3>
+                        <p class="card-desc-body">Emerging trends in property development, including mixed-use projects, sustainable design, and smart city concepts.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="market">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop" alt="Ghana real estate market" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-building-columns"></i></div>
+                        <span class="section-badge-tag">Market Trends</span>
+                        <h3 class="card-title-text">Ghana Real Estate Market Outlook</h3>
+                        <p class="card-desc-body">Comprehensive analysis of the Ghanaian real estate market, including pricing trends, demand drivers, and investment opportunities.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&auto=format&fit=crop" alt="Quality control in construction" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-trowel-bricks"></i></div>
+                        <span class="section-badge-tag">Construction</span>
+                        <h3 class="card-title-text">Quality Control in Construction Projects</h3>
+                        <p class="card-desc-body">Best practices for ensuring quality control and safety compliance in construction projects from planning to completion.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="glassmorphic-premium-card blog-card-item-node service-image-card scroll-reveal-element" data-category="investment">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop" alt="Land investment" class="sic-img">
+                    <div class="sic-body">
+                        <div class="card-icon-header"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <span class="section-badge-tag">Investment</span>
+                        <h3 class="card-title-text">Land Investment: A Smart Choice</h3>
+                        <p class="card-desc-body">Understanding the benefits of land investment, including capital appreciation, development potential, and portfolio diversification.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="premium-footer">
+        <div class="footer-wave-separator">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill-path"></path>
+            </svg>
+        </div>
+        <div class="footer-grid-layout max-width-container" style="padding: 20px">
+            <div class="footer-brand-column">
+                <div class="logo-wrapper footer-logo">
+                    <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="footer-logo-img">
+                    <span class="logo-text">BLUE <span class="logo-accent">SLATE</span></span>
+                </div>
+                <p class="brand-pitch-text">Trust. Commitment. Excellence. We deliver premium real estate solutions, luxury property development, and professional construction services across Ghana.</p>
+                <p class="brand-pitch-text" style="font-size:0.85rem; color: var(--color-sea-blue);">
+                    <i class="fa-solid fa-location-dot"></i> GZ-107-8146, P.O. Box TS 881, Teshie
+                </p>
+                <div class="social-links-row">
+                    <a href="https://www.instagram.com/realtyblueslate" target="_blank" class="social-glass-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@blue.slate.realty" target="_blank" class="social-glass-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/@blueslaterealty" target="_blank" class="social-glass-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/233540461103" target="_blank" class="social-glass-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Quick Links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+                    <li><a href="blog.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Insights</a></li>
+                    <li><a href="contact.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Our Services</h4>
+                <ul class="footer-links-list">
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Residential Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Commercial Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Sales</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Management</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Land Sales</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4 class="column-title">Contact Us</h4>
+                <ul class="footer-links-list footer-contact-list">
+                    <li><a href="tel:+233540461103" class="frame-link"><i class="fa-solid fa-phone"></i> 054 046 1103</a></li>
+                    <li><a href="tel:+233543489946" class="frame-link"><i class="fa-solid fa-phone"></i> 054 348 9946</a></li>
+                    <li><a href="https://wa.me/233540461103" target="_blank" class="frame-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                    <li><a href="mailto:okangmens@gmail.com" class="frame-link"><i class="fa-solid fa-envelope"></i> okangmens@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-baseline">
+            <div class="baseline-container max-width-container">
+                <span class="copyright-notice">© 2026 Blue Slate Realty. All rights reserved. Trust. Commitment. Excellence.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="backToTopButton" class="back-to-top-scroller" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up-long"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Blue Slate Realty — Trust. Commitment. Excellence. Learn about our journey, leadership, and dedication to premium real estate and construction services across Ghana.">
+    <meta name="keywords" content="about blue slate realty, real estate company Ghana, construction company, Christopher Okang, property development Ghana">
+    <meta name="author" content="Blue Slate Realty">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://theblueslaterealty.com/about">
+    <meta property="og:title" content="About Blue Slate Realty | Trust. Commitment. Excellence.">
+    <meta property="og:description" content="Building a legacy of premium real estate and construction services across Ghana since 2014. Meet our leadership and discover our journey.">
+    <meta property="og:image" content="images/logo2.jpeg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://theblueslaterealty.com/about">
+    <meta property="twitter:title" content="About Blue Slate Realty | Trust. Commitment. Excellence.">
+    <meta property="twitter:description" content="Building a legacy of premium real estate and construction services across Ghana since 2014.">
+    <meta property="twitter:image" content="images/logo2.jpeg">
+
+    <title>About Us | Blue Slate Realty — Trust. Commitment. Excellence.</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet (same style.css as index) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo2.jpeg" type="image/x-icon">
+
+    <!-- Structured Data: AboutPage -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": "About Blue Slate Realty",
+            "description": "Building a legacy of premium real estate and construction services across Ghana since 2014.",
+            "publisher": {
+                "@type": "RealEstateAgent",
+                "name": "Blue Slate Realty",
+                "telephone": "+233-54-046-1103",
+                "email": "okangmens@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "GZ-107-8146, P.O. Box TS 881",
+                    "addressLocality": "Teshie",
+                    "addressCountry": "GH"
+                },
+                "founder": {
+                    "@type": "Person",
+                    "name": "Christopher Okang",
+                    "jobTitle": "CEO"
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Mobile close button – hidden on desktop, visible when menu is open */
+        .mobile-close-btn {
+            display: none;
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 40px;
+            height: 40px;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1501; /* above the nav itself */
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .navigation-navbar {
+                /* make it relative for absolute positioning of close button */
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 82%;
+                max-width: 360px;
+                height: 100dvh;
+                background: rgba(5,10,20,0.97);
+                backdrop-filter: blur(30px);
+                padding: 104px 28px 28px;
+                transition: right 0.52s cubic-bezier(0.77, 0, 0.175, 1);
+                z-index: 1500;
+            }
+
+            .mobile-close-btn {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .media-placeholder-graphic img {
+                width: 100%;
+                object-fit: contain;
+            }
+        }
+    </style>
+
+</head>
+<body class="loading">
+
+    <!-- ==================== MOUSE GLOW TRACKER ==================== -->
+    <div class="mouse-glow-tracker" id="mouseGlow"></div>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header class="main-header" id="stickyHeader">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo-wrapper frame-link">
+                <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="header-logo">
+                <span class="logo-text">BLUE <span class="logo-accent">SLATE</span></span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation-navbar" id="mainNav">
+                <!-- CLOSE BUTTON -->
+                <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close Menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <ul class="nav-links-list">
+                    <li><a href="index.html" class="nav-item active frame-link">Home</a></li>
+                    <li><a href="about.html" class="nav-item frame-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-item frame-link">Services</a></li>
+                    <li><a href="blog.html" class="nav-item frame-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-item frame-link">Contact</a></li>
+                    <li><a href="properties.html" class="nav-item active frame-link">Properties</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <a href="tel:+233540461103" class="btn-call-glass frame-link">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+                <a href="https://wa.me/233540461103" target="_blank" class="btn-whatsapp-glass frame-link">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="contact.html#booking-section" class="btn-liquid-glass frame-link">
+                    <span>Enquire Now</span>
+                    <div class="fluid-wave"></div>
+                </a>
+                <button class="mobile-toggle-hamburger" id="hamburgerMenu" aria-label="Toggle Navigation Menu">
+                    <span class="bar line-top"></span>
+                    <span class="bar line-mid"></span>
+                    <span class="bar line-bot"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- Inner Hero Banner -->
+        <section class="inner-hero-canvas">
+            <span class="section-badge-tag">About Blue Slate Realty</span>
+            <h1 class="shimmer-text">Trust. Commitment. Excellence.</h1>
+            <p>Building a legacy of premium real estate and construction services across Ghana since 2014.</p>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="global-content-section">
+            <div class="corporate-profile-split">
+                <div class="narrative-text-block scroll-reveal-element reveal-left">
+                    <span class="section-badge-tag">Our Story</span>
+                    <h3>Building Trust Through Excellence</h3>
+                    <p><strong>Blue Slate Realty</strong> is a premier real estate and construction company dedicated to delivering exceptional property solutions across Ghana. With a commitment to quality, integrity, and client satisfaction, we transform dreams into reality — one project at a time.</p>
+                    <p>Led by <strong>Christopher Okang (C.E.O.)</strong>, our team of experienced professionals brings years of expertise in residential and commercial construction, property sales, land development, and property management throughout Ghana.</p>
+                    <p>Our motto, <strong>"Trust. Commitment. Excellence."</strong>, is not just words — it reflects our dedication to building lasting relationships with our clients through transparent, reliable, and superior service in every transaction.</p>
+                    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="contact.html#booking-section" class="btn-liquid-glass frame-link">
+                            <span>Get In Touch</span>
+                            <div class="fluid-wave"></div>
+                        </a>
+                        <a href="services.html" class="btn-secondary-glass frame-link">
+                            <i class="fa-solid fa-arrow-right"></i> Our Services
+                        </a>
+                    </div>
+                </div>
+
+                <div class="media-composition-frame scroll-reveal-element reveal-right">
+                    <div class="media-placeholder-graphic">
+                        <img src="images/logo2.jpeg" alt="Blue Slate Realty — Building Excellence in Ghana" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Strip -->
+        <section class="global-content-section" style="padding-top:0;">
+            <div class="scroll-reveal-element" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;background:var(--glass-border);border-radius:20px;overflow:hidden;border:1px solid var(--glass-border);">
+                <div style="background:var(--glass-bg);backdrop-filter:var(--glass-blur);padding:32px 24px;text-align:center;">
+                    <span style="font-size:2.2rem;font-weight:850;background:linear-gradient(135deg,#fff,#8ad7f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">150+</span>
+                    <p style="color:#9fb3c8;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-top:6px;">Properties Sold</p>
+                </div>
+                <div style="background:var(--glass-bg);backdrop-filter:var(--glass-blur);padding:32px 24px;text-align:center;">
+                    <span style="font-size:2.2rem;font-weight:850;background:linear-gradient(135deg,var(--color-gold-light),var(--color-gold-accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">85+</span>
+                    <p style="color:#9fb3c8;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-top:6px;">Projects Built</p>
+                </div>
+                <div style="background:var(--glass-bg);backdrop-filter:var(--glass-blur);padding:32px 24px;text-align:center;">
+                    <span style="font-size:2.2rem;font-weight:850;background:linear-gradient(135deg,#fff,#8ad7f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">12+</span>
+                    <p style="color:#9fb3c8;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-top:6px;">Years Experience</p>
+                </div>
+                <div style="background:var(--glass-bg);backdrop-filter:var(--glass-blur);padding:32px 24px;text-align:center;">
+                    <span style="font-size:2.2rem;font-weight:850;background:linear-gradient(135deg,var(--color-gold-light),var(--color-gold-accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">99%</span>
+                    <p style="color:#9fb3c8;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-top:6px;">Client Satisfaction</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones Timeline (now with images) -->
+        <section class="global-content-section" style="background: rgba(26, 107, 138, 0.025); border-top: 1px solid rgba(255,255,255,0.025); border-bottom: 1px solid rgba(255,255,255,0.025);">
+            <div class="section-structural-header scroll-reveal-element">
+                <span class="section-badge-tag">Our Journey</span>
+                <h2>Our Milestones</h2>
+                <div class="gold-divider"></div>
+                <p class="section-subtitle">From humble beginnings to becoming a trusted name in Ghanaian real estate and construction.</p>
+            </div>
+
+            <div class="timeline-vertical-structure">
+                <!-- 2014: Foundation -->
+                <div class="timeline-milestone-node scroll-reveal-element">
+                    <div class="timeline-glass-card" style="overflow:hidden;padding:0;">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&auto=format&fit=crop" alt="Foundation beginnings" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy">
+                        <div style="padding:22px 24px 24px;">
+                            <span class="milestone-year">2014</span>
+                            <h4>Foundation</h4>
+                            <p>Blue Slate Realty was established in Teshie, Accra, with a clear vision to provide premium real estate and construction services across Ghana.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2018: Expansion -->
+                <div class="timeline-milestone-node scroll-reveal-element">
+                    <div class="timeline-glass-card" style="overflow:hidden;padding:0;">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop" alt="Business expansion" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy">
+                        <div style="padding:22px 24px 24px;">
+                            <span class="milestone-year">2018</span>
+                            <h4>Expansion</h4>
+                            <p>Expanded operations to include commercial construction and professional property management services across major cities including Tema and Kumasi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2022: Innovation -->
+                <div class="timeline-milestone-node scroll-reveal-element">
+                    <div class="timeline-glass-card" style="overflow:hidden;padding:0;">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&auto=format&fit=crop" alt="Modern construction innovation" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy">
+                        <div style="padding:22px 24px 24px;">
+                            <span class="milestone-year">2022</span>
+                            <h4>Innovation</h4>
+                            <p>Introduced modern construction techniques, sustainable building practices, and digital client management systems to enhance quality and efficiency.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2026: Industry Leadership -->
+                <div class="timeline-milestone-node scroll-reveal-element">
+                    <div class="timeline-glass-card" style="overflow:hidden;padding:0;">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&auto=format&fit=crop" alt="Industry leadership" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy">
+                        <div style="padding:22px 24px 24px;">
+                            <span class="milestone-year">2026</span>
+                            <h4>Industry Leadership</h4>
+                            <p>Recognised as a trusted leader in Ghana's real estate and construction sector, delivering excellence across residential, commercial, and land development projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CEO Section (now with real photo) -->
+        <section class="global-content-section">
+            <div class="section-structural-header scroll-reveal-element">
+                <span class="section-badge-tag">Our Leadership</span>
+                <h2>Meet Our CEO</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="scroll-reveal-element" style="max-width:820px;margin:0 auto;">
+                <div style="background:var(--glass-bg-strong);border:1px solid var(--glass-border-strong);backdrop-filter:var(--glass-blur);border-radius:28px;padding:48px 40px;text-align:center;position:relative;overflow:hidden;">
+                    <div style="position:absolute;inset:0;background:linear-gradient(145deg,rgba(26,107,138,.06),transparent 50%);pointer-events:none;"></div>
+
+                    <!-- CEO Photo -->
+                    <div style="width:150px;height:150px;border-radius:50%;overflow:hidden;margin:0 auto 24px;border:3px solid var(--color-gold-accent);box-shadow:0 0 0 8px rgba(201,168,76,.10),0 20px 50px rgba(0,0,0,.35);position:relative;z-index:1;">
+                        <img src="images/ceo.jpg" alt="Christopher Okang — CEO Blue Slate Realty" style="object-fit:fit;display:block;" loading="lazy">
+                    </div>
+
+                    <h3 style="font-size:1.9rem;font-weight:820;position:relative;z-index:1;margin-bottom:6px;">Christopher Okang</h3>
+                    <p style="color:var(--color-gold-accent);font-weight:650;margin-bottom:20px;font-size:.95rem;letter-spacing:.5px;position:relative;z-index:1;">Chief Executive Officer &mdash; Blue Slate Realty</p>
+
+                    <div style="width:40px;height:2px;background:linear-gradient(90deg,var(--color-gold-accent),var(--color-sea-blue-soft));border-radius:2px;margin:0 auto 24px;position:relative;z-index:1;"></div>
+
+                    <p style="color:var(--color-light-slate);max-width:580px;margin:0 auto;line-height:1.8;font-size:.97rem;position:relative;z-index:1;">With over a decade of experience in real estate and construction, Christopher Okang leads Blue Slate Realty with a vision of excellence, integrity, and client-centric service. His dedication to quality and innovation has established the company as a trusted name across Ghana's property and construction industry.</p>
+
+                    <div style="display:flex;gap:10px;justify-content:center;margin-top:28px;flex-wrap:wrap;position:relative;z-index:1;">
+                        <a href="contact.html#booking-section" class="btn-liquid-glass frame-link">
+                            <span>Contact Christopher</span>
+                            <div class="fluid-wave"></div>
+                        </a>
+                        <a href="tel:+233540461103" class="btn-secondary-glass frame-link">
+                            <i class="fa-solid fa-phone"></i> 054 046 1103
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="premium-footer">
+        <div class="footer-wave-separator">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill-path"></path>
+            </svg>
+        </div>
+        <div class="footer-grid-layout max-width-container" style="padding: 20px">
+            <!-- Brand Column -->
+            <div class="footer-brand-column">
+                <div class="logo-wrapper footer-logo">
+                    <img src="images/logo2.jpeg" alt="Blue Slate Realty" class="footer-logo-img">
+                    <span class="logo-text">BLUE <span class="logo-accent">SLATE</span></span>
+                </div>
+                <p class="brand-pitch-text">Trust. Commitment. Excellence. We deliver premium real estate solutions, luxury property development, and professional construction services across Ghana.</p>
+                <p class="brand-pitch-text" style="font-size:0.85rem; color: var(--color-sea-blue);">
+                    <i class="fa-solid fa-location-dot"></i> GZ-107-8146, P.O. Box TS 881, Teshie
+                </p>
+                <div class="social-links-row">
+                    <a href="https://www.instagram.com/realtyblueslate" target="_blank" class="social-glass-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@blue.slate.realty" target="_blank" class="social-glass-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/@blueslaterealty" target="_blank" class="social-glass-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/233540461103" target="_blank" class="social-glass-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-links-column">
+                <h4 class="column-title">Quick Links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+                    <li><a href="blog.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Insights</a></li>
+                    <li><a href="contact.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            <!-- Services -->
+            <div class="footer-links-column">
+                <h4 class="column-title">Our Services</h4>
+                <ul class="footer-links-list">
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Residential Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Commercial Construction</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Sales</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Property Management</a></li>
+                    <li><a href="services.html" class="frame-link"><i class="fa-solid fa-chevron-right"></i> Land Sales</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-links-column">
+                <h4 class="column-title">Contact Us</h4>
+                <ul class="footer-links-list footer-contact-list">
+                    <li><a href="tel:+233540461103" class="frame-link"><i class="fa-solid fa-phone"></i> 054 046 1103</a></li>
+                    <li><a href="tel:+233543489946" class="frame-link"><i class="fa-solid fa-phone"></i> 054 348 9946</a></li>
+                    <li><a href="https://wa.me/233540461103" target="_blank" class="frame-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                    <li><a href="mailto:okangmens@gmail.com" class="frame-link"><i class="fa-solid fa-envelope"></i> okangmens@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-baseline">
+            <div class="baseline-container max-width-container">
+                <span class="copyright-notice">© 2026 Blue Slate Realty. All rights reserved. Trust. Commitment. Excellence.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="backToTopButton" class="back-to-top-scroller" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up-long"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
